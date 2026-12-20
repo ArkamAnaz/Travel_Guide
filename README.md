@@ -2,16 +2,19 @@
 
 A new Flutter project.
 
+description: "Travel Guide - explore the best places in Sri Lanka."
+
 ## Getting Started
 
 This project is a starting point for a Flutter application.
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: 
+  cupertino_icons: 
+  flutter_riverpod:      # state management
+  firebase_core:         # connects the app to Firebase
+  cloud_firestore:       # online database with offline support
+  shared_preferences:    # small offline storage on the phone
+  flutter_launcher_icons:    # makes the app icon from assets/logo.png
